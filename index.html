@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Z</title>
+    <!-- CDN Externos Inicio -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- CDN Externos Fin -->
+    <!-- SE AGREGA CSS -->
+    <link rel="stylesheet" href="assets/css/script.css">
+</head>
+
+<body>
+    <div class="container text-center">
+        <header>
+            <img src="assets/img-portada/DBZ-portada.png" class="img-fluid" alt="...">
+        </header>
+    </div>
+
+    <div class="container">
+        <nav class="nav justify-content-center">
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html" style="color: rgb(0, 0, 0);">
+                        <p class="fs-4">Inicio</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#conocenos" style="color: rgb(0, 0, 0);">
+                        <p class="fs-4">Conocenos</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#productos" style="color: rgb(0, 0, 0);">
+                        <p class="fs-4">Productos</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#ubicacion" style="color: rgb(0, 0, 0);">
+                        <p class="fs-4">ubicacion</p>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+     <!-- BOTON SUBIR -->
+    <div> <!--LA LINEA DE ONCLICK onclick="agregarCarrito1()"  SE DEBE CONFIGURAR PARA ELIMINAR CANTIDAD-->
+        <!--SE DEBE CONFIGURAR EL ID TAMBIEN-->
+        <button class="btn btn-primary position-fixed bottom-0 end-0 m-4 shadow-lg"
+                style="z-index: 1050; border-radius: 50px; padding: 15px 40px;" 
+                onclick="vaciarCarrito()"
+                id="VaciarCarrito">
+            Vaciar Carrito <span id="contador">0</span>
+        </button>
+    </div>
+</div>
+    
+    <!--FIN BOTON SUBIR-->
+
+    <!-- Aqui pondremos un carrousel con bootstrap -->
+    <section class="container mb-5">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/img/dbz.jpg" class="d-block w-75 mx-auto" alt="dbz">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/img/dbz1.jpg" class="d-block w-75 mx-auto" alt="DBZ1">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/img/dbz2.jpg" class="d-block w-75 mx-auto" alt="DBZ2">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+    <!-- TERMINA CODIGO DEL CARROUSEL -->
+
+    
+
+    <!-- Aqui va el codigo para conocenos -->
+    <div class="container p-3 mb-2 bg-primary text-white">
+        <section>
+            <section id="conocenos">
+                <p>En <strong>Nenucommerce</strong>, no solo vendemos productos; somos el punto de encuentro para
+                    quienes crecieron intentando hacer un <span class="highlight">Kamehameha</span> frente al espejo.
+                    Nuestra pasión por el universo de <strong>Dragon Ball Z</strong> nos ha llevado a reunir la
+                    colección más completa de guerreros Z en un solo lugar.</p>
+
+                <p>Nuestra misión es simple: ayudarte a elevar tu "ki" al máximo nivel con artículos que todo saiyajin
+                    de corazón desearía tener en su estantería.</p>
+            </section>
+
+            <hr>
+
+            <div class="container">
+                <section class="text-center mt-3">
+                    <h2 class="mt-3">¿Qué encontrarás en NenuCommerce</h2>
+                    <p>Contamos con una selección curada para coleccionistas novatos y expertos:</p>
+                    <ul class="container list-group list-group-flush">
+                        <li class="list-group-item p-3 mb-2 bg-primary text-white"><strong>Figuras de Colección:</strong> Desde las líneas más
+                            detalladas como <em>S.H. Figuarts</em> y <em>Banpresto</em> hasta estatuas de resina de
+                            edición limitada.</li>
+                        <li class="list-group-item p-3 mb-2 bg-primary text-white"><strong>Vestimenta:</strong> Camisetas con diseños exclusivos,
+                            sudaderas de entrenamiento de la Escuela Tortuga y accesorios que hasta Vegeta envidiaría.
+                        </li>
+                        <li class="list-group-item p-3 mb-2 bg-primary text-white"><strong>Álbumes y Cartas:</strong> Completa tu colección con sobres,
+                            misiones y álbumes clásicos que te harán revivir la nostalgia de los 90.</li>
+                        <li class="list-group-item p-3 mb-2 bg-primary text-white"><strong>Peluches y Merch:</strong> Para los más pequeños (o los que
+                            siguen siendo niños por dentro), tenemos peluches de Shenlong, Majin Boo y más.</li>
+                    </ul>
+                </section>
+            </div>
+            <!-- Fin del conocenos -->
+
+            <!-- Productos -->
+            <div class="container" id="productos">
+                <main>
+                    <h2 class="container text-center">Productos</h2>
+                </main>
+            </div>
+            <div class="container">
+                <section class="container">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/album-dbz.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                    <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/album-dbz1.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a short card.</p>
+                                    <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/cartas-dbz.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content.</p>
+                                    <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/cartas-dbz2.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/peluche-goku-ssj4.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/peluche-vegeta.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/polera-goku.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/polera-vegeta-ssj4.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="assets/img-productos/super-vegeta.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">This is a longer card with supporting text below as a natural
+                                        lead-in
+                                        to additional content. This content is a little bit longer.</p>
+                                        <button class="btn btn-primary" onclick="agregarCarrito()" id="agregarCarrito">Añadir al carrito</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- Fin de los productos -->
+            <!-- Inicio Ubicacion-->
+            <div class="container mt-5" id="ubicacion">
+                <section class="container mt-3 text-center">
+                    <h2>Encuentra nuestra "NenuCommerce"</h2>
+                    <p>Si quieres ver los productos en persona y sentir el poder de las Esferas del Dragón, visítanos en
+                        nuestra tienda
+                        física:</p>
+                    <ul>
+                        <li><strong>Dirección:</strong> Avenida del Camino de la Serpiente #777, Sector Satán City,
+                            Distrito Central.
+                        </li>
+                        <li><strong>Teléfono:</strong> +56 9 9000-8000</li>
+                        <li><strong>Horario:</strong> Lunes a Sábado de 10:00 a 20:00 hrs.</li>
+                    </ul>
+                    <img src="assets/img/capsule-corp.png" class="rounded mx-auto d-block" alt="Mapa Tienda">
+
+
+                    <footer>
+                        <p class="footer-note">¡Te esperamos para elevar tu colección a un nivel de más de 8,000!</p>
+                    </footer>
+                </section>
+            </div>
+        </section>
+    </div>
+    <!-- fin Ubicacion -->
+
+    
+
+    <!-- FOOTER -->
+    <div class="container">
+        <div class="container">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Inicio</a></li>
+                    <li class="nav-item"><a href="#conocenos" class="nav-link px-2 text-body-secondary">Conocenos</a></li>
+                    <li class="nav-item"><a href="#productos" class="nav-link px-2 text-body-secondary">Productos</a></li>
+                    <li class="nav-item"><a href="#ubicacion" class="nav-link px-2 text-body-secondary">Ubicacion</a></li>
+                </ul>
+                <p class="text-center text-body-secondary">© 2026 NenuCommerce, Inc</p>
+            </footer>
+        </div>
+    </div>
+    <!-- FIN FOOTER -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+        <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>
